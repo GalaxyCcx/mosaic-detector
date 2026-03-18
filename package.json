@@ -1,0 +1,21 @@
+{
+  "name": "mosaic-detector",
+  "version": "1.0.0",
+  "description": "马赛克图片检测工具",
+  "main": "src/detector.js",
+  "scripts": {
+    "detect": "node src/detector.js",
+    "detect:folder": "node src/detector.js ./images"
+  },
+  "keywords": [
+    "mosaic",
+    "blur",
+    "image-detection"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "jimp": "^1.6.0",
+    "sharp": "^0.34.5"
+  }
+}
